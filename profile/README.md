@@ -36,7 +36,9 @@ Our experience includes projects across Brazil, the United States and Portugal, 
 - Fitness and personal training
 - Dentistry and healthcare
 
-[Explore our official portfolio](https://igtechsolutions.com.br)
+[View our GitHub Portfolio | Conheça nosso portfólio](https://github.com/igtechsolutions/igtech-portfolio)
+
+[Visit our official website](https://igtechsolutions.com.br)
 
 ## Technologies & Tools
 
